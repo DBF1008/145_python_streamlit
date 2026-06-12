@@ -64,7 +64,7 @@ dev = [
   # We fix mypy to a version to avoid breaking our CI on updates,
   # and have dependabot handle the updates instead.
   "mypy==2.1.0",
-  "mypy-protobuf>=3.2",
+  "mypy-protobuf>=5.1.0",
   "semver>=3",
   "setuptools>=65.5.1",
   "build",
